@@ -10,3 +10,4 @@ $route['vehiculos/guardar'] = 'vehiculos/guardar';
 $route['vehiculos/editar/(:num)'] = 'vehiculos/editar/$1';
 $route['vehiculos/actualizar/(:num)'] = 'vehiculos/actualizar/$1';
 $route['vehiculos/eliminar/(:num)'] = 'vehiculos/eliminar/$1';
+$route['vehiculos/ver/(:num)'] = 'vehiculos/ver/$1';

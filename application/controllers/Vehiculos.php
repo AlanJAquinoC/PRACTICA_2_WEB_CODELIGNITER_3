@@ -17,6 +17,13 @@ class Vehiculos extends CI_Controller
         $this->load->view('vehiculos/index', $data);
     }
 
+    //* VER DETALLES
+    public function ver($id)
+    {
+        $data['vehiculo'] = $this->Vehiculo_model->get_by_id($id);
+        $this->load->view('vehiculos/ver', $data);
+    }
+
     //* CREATE -> mostrar formulario
     public function crear()
     {
